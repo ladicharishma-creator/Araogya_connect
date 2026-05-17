@@ -11,7 +11,7 @@ export default function SymptomChecker() {
   const checkSymptoms = async () => {
     setLoading(true);
     try {
-      const res = await axios.post("http://localhost:5000/api/symptoms/check", {
+      const res = await axios.post("https://rural-healthcare.onrender.com/api/symptoms/check", {
         symptoms,
         language: i18n.language,
       });

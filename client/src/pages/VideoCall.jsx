@@ -3,7 +3,7 @@ import { useParams } from "react-router-dom";
 import { io } from "socket.io-client";
 import Peer from "simple-peer";
 
-const socket = io("http://localhost:5000");
+const socket = io("https://rural-healthcare.onrender.com");
 
 export default function VideoCall() {
   const { roomId } = useParams();
